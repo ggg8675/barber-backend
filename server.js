@@ -9,7 +9,7 @@ app.use(cors()); // Разрешаем нашему сайту на GitHub сл�
 app.use(express.json());
 
 // === НАСТРОЙКИ (ВСТАВЬ СВОИ ДАННЫЕ) ===
-const BOT_TOKEN = "8812775418:AAH6MIA9oD8AKteFtU2cyiOG 4npspqNlqfY"; 
+const BOT_TOKEN = "8812775418:AAH6MIA9oD8AKteFtU2cyiOG4npspqNlqfY"; 
 const PORT = process.env.PORT || 3000;
 
 // Подключаем Telegram-бота
